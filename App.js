@@ -1,6 +1,6 @@
 // App.js
 // Activity 6: Multi-Tab Application with Shared State
-// Melben Belano - BSSIT 3A, Northwest Samar State University
+// Dacutanan, rhiza mae - BSIT 3A, Northwest Samar State University
 //
 // Structure:  AppProvider (global state)
 //               -> NavigationContainer
