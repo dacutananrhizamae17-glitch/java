@@ -1,8 +1,3 @@
-// AppContext.js
-// Global state for the whole app (Context API).
-// Any screen can read and update this data with useContext(AppContext),
-// so nothing is passed down through props.
-
 import React, { createContext, useState, useCallback, useMemo } from 'react';
 import { Platform } from 'react-native';
 
