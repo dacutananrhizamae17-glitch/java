@@ -1,6 +1,3 @@
-// SettingsTab.js
-// Tab 2: edits the shared profile. Saving here instantly updates the Studio tab.
-
 import React, { useContext, useState } from 'react';
 import {
   View,
