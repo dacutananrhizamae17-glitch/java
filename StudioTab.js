@@ -1,7 +1,3 @@
-// StudioTab.js
-// Tab 1: shows the shared profile (set in the Settings tab)
-// and lets the user count finished practice sheets.
-
 import React, { useContext } from 'react';
 import {
   View,
